@@ -1,0 +1,77 @@
+body {
+	background: black;
+	font-family: "Comic Neue";
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+}
+
+.postcard {
+	width: 700px;
+	height: 500px;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: stretch;
+	background: white;
+	padding: 12px;
+}
+
+h1 {
+	color: black;
+	font-size: 2.5rem;
+	margin-top: 20px;
+}
+
+header {
+	width: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+header img {
+	width: 80px;
+	height: 80px;
+}
+
+main {
+	flex: 1;
+	padding: 0px 14px 0px 3px;
+	font-size: 22px;
+}
+
+aside {
+	flex: 1;
+	padding: 0px 3px 0px 6px;
+	font-size: 22px;
+}
+
+aside p {
+	padding: 0;
+	margin-bottom: 16px;
+}
+
+footer {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 100%;
+}
+
+input[type="text"] {
+	border: none;
+	border-bottom: 2px solid #000;
+	outline: none;
+	margin: 0 0 30px;
+	font-size: 22px;
+	background: transparent;
+	width: 100%;
+	font-family: "Comic Neue";
+}
+
+button {
+	font-size: 22px;
+	padding: 3px 3px 6px;
+}
